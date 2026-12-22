@@ -235,3 +235,32 @@ a { color: inherit; text-decoration: none; }
 .admission-requirements li::marker {
   color: #6d9bb9;
 }
+
+/* Academic publications */
+.publication-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.publication-list li {
+  display: grid;
+  grid-template-columns: 38px minmax(0, 1fr);
+  column-gap: 8px;
+  align-items: start;
+  margin: 0 0 16px;
+  line-height: 1.9;
+}
+.publication-list li:last-child { margin-bottom: 0; }
+.publication-number {
+  color: #6d9bb9;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+@media (max-width: 680px) {
+  .publication-list li {
+    grid-template-columns: 32px minmax(0, 1fr);
+    column-gap: 6px;
+    margin-bottom: 14px;
+  }
+}
+
